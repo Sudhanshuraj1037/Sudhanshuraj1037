@@ -499,9 +499,9 @@ AWS                        ███░░░░░░░░░░░░░░�
 
 ---
 
-# 🎯 2026 Goals
+# 🎯 2027 Goals
 
-- 🎯 Solve **300+ LeetCode** problems
+- 🎯 Solve **500+ LeetCode** problems
 - 🤖 Build **10+ AI/ML Projects**
 - 🌍 Contribute to Open Source
 - 📚 Master Machine Learning & Deep Learning
